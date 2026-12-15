@@ -1,105 +1,54 @@
-# Revue & Retrospective – Scrum
+# Comprendre la Revue de Sprint et la Rétrospective
 
-## 1. Objectif de l’atelier
+## 1. Différence entre Sprint Review et Sprint Retrospective
 
-L’objectif de cet atelier est de valider l’incrément réalisé durant le Sprint, recueillir les feedbacks des utilisateurs et analyser le fonctionnement de l’équipe afin d’améliorer le prochain Sprint.
+### Sprint Review
 
----
+La Sprint Review est une réunion organisée à la fin du Sprint pour présenter les fonctionnalités réalisées et vérifier leur fonctionnement avec le Product Owner (formateur).
 
-## 2. Sprint Review
+Elle permet de recevoir des remarques et de valider le travail réalisé.
 
-La Sprint Review est une réunion organisée à la fin du Sprint pour présenter le travail réalisé aux parties prenantes.
+**Go / No-Go :**
+- Go : le travail est validé et peut continuer.
+- No-Go : le travail nécessite des corrections ou des améliorations.
 
-### Objectifs
-- Présenter les fonctionnalités développées.
-- Vérifier que l’incrément respecte la Definition of Done (DoD).
-- Recueillir les feedbacks.
-- Adapter le Product Backlog.
+### Sprint Retrospective
 
-### Incrément du Sprint 1
+La Sprint Retrospective est une réunion organisée pour analyser le déroulement du Sprint.
 
-Pour le projet **Gestion de Véhicules V2**, l’incrément réalisé contient :
+Elle permet d'identifier :
+- Les points positifs.
+- Les difficultés rencontrées.
+- Les actions d'amélioration pour le prochain Sprint.
 
-- Ajouter un véhicule.
-- Consulter la liste des véhicules.
+**Différence principale :**
 
----
+La Sprint Review évalue le produit réalisé, tandis que la Sprint Retrospective améliore la méthode de travail.
 
-## 3. Démonstration Live
+## 2. Application au Projet Technique : Gestion des Véhicules V2
 
-Une démonstration permet de présenter les fonctionnalités directement dans l’application.
+### A. Exemple de Sprint Review
 
-### Scénario de démonstration
+À la fin du Sprint, je présente au formateur la fonctionnalité d'ajout d'un véhicule.
 
-1. Ouvrir l’application.
-2. Accéder au formulaire d’ajout.
-3. Ajouter un véhicule avec des informations valides.
-4. Vérifier que le véhicule est enregistré.
-5. Consulter la liste des véhicules.
+Pendant la démonstration, je montre :
+1. Le formulaire d'ajout d'un véhicule.
+2. La saisie de la marque, du modèle et de l'année.
+3. L'enregistrement des données dans un fichier JSON.
+4. L'affichage du véhicule ajouté dans la liste.
 
-### Validation de la DoD
+Le Product Owner (formateur) vérifie le fonctionnement de cette fonctionnalité et donne sa validation Go / No-Go.
 
-L’incrément est considéré comme terminé si :
+### B. Exemple de Sprint Retrospective
 
-- Les fonctionnalités sont développées.
-- Les données sont correctement enregistrées.
-- Les fonctionnalités sont testées.
-- Les critères d’acceptation sont respectés.
-- Aucun bug bloquant n’est présent.
+Après la Review, j'analyse mon travail :
 
----
-
-## 4. Feedback des utilisateurs
-
-Les feedbacks permettent d'identifier les améliorations possibles du produit.
-
-### Exemples de feedbacks
-
-| Feedback | Action |
+| Élément | Bilan |
 |---|---|
-| Ajouter une recherche de véhicule | Ajouter une User Story au Product Backlog |
-| Améliorer les messages de confirmation | Créer une tâche d’amélioration |
-| Simplifier le formulaire d’ajout | Étudier et prioriser l'amélioration |
+| Point positif | Le formulaire d'ajout fonctionne correctement. |
+| Difficulté | J'ai rencontré des problèmes lors de l'enregistrement des données JSON. |
+| Action d'amélioration | Tester chaque fonctionnalité étape par étape et vérifier les données avant leur enregistrement. |
 
-Les feedbacks sont analysés puis ajoutés au Product Backlog selon leur priorité.
+## 3. Conclusion
 
----
-
-## 5. Sprint Retrospective
-
-La Sprint Retrospective est une réunion qui permet à l’équipe d’analyser son fonctionnement et d’améliorer sa manière de travailler.
-
-### Les trois questions principales
-
-**What went well?**
-- Les fonctionnalités principales ont été réalisées.
-- La collaboration de l’équipe était efficace.
-
-**What didn't go well?**
-- Des problèmes de connexion à la base de données ont provoqué des retards.
-- Certaines tâches étaient trop grandes.
-
-**What can we improve?**
-- Tester la connexion à la base de données dès le début.
-- Découper les tâches en micro-tâches.
-- Améliorer la communication entre les membres.
-
----
-
-## 6. Plan d’amélioration – Sprint 2
-
-| Action | Responsable | Mesure de réussite |
-|---|---|---|
-| Tester la connexion DB avant le développement | Équipe | Test réalisé au début du Sprint |
-| Découper les tâches en micro-tâches | Équipe | Tâches de 1 à 3 heures |
-| Tester chaque fonctionnalité avant Done | Équipe | Toutes les fonctionnalités testées |
-
----
-
-## 7. Conclusion
-
-La Sprint Review permet de valider l’incrément et de recueillir les feedbacks des utilisateurs.
-
-La Sprint Retrospective permet d’analyser le fonctionnement de l’équipe et de définir des actions d’amélioration concrètes.
-
-**Objectif final : améliorer continuellement le produit et la manière de travailler de l’équipe.**
+La Sprint Review permet de présenter et de valider le travail réalisé, tandis que la Sprint Retrospective permet d'améliorer l'organisation et la méthode de travail pour les prochains Sprints.
