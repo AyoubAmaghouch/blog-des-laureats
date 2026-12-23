@@ -1,27 +1,36 @@
 # Diagramme de contexte — Itération 1 (Sprint 1)
 
 - **Phase :** Analyse
-- **User Story :** US-01 — Lire un article (Epic 1, 2 pts)
-- **Règle d'itération :** numéro d'itération = numéro de Sprint. Ce diagramme évoluera uniquement si un nouvel acteur ou système externe apparaît dans un sprint ultérieur.
+- **Itération :** 1 (numéro d'itération = numéro de Sprint)
+- **Sources :** `docs/analyse/personas.md` et `scrum/product-backlog.md` (Sprint 0)
+- **User Story du Sprint 1 :** US-01 — Lire un article (Epic 1, 2 pts)
 
-## Acteurs
+Le diagramme de contexte montre le Blog des Lauréats comme une **boîte noire** : on voit avec quels acteurs externes il échange, sans montrer son code interne.
 
-| Acteur | Rôle au Sprint 1 |
-| --- | --- |
-| **Visiteur / Lecteur** | Consulte la liste des articles publiés et lit un article complet, sans authentification. |
-| **Auteur (Lauréat)** | Auteur des articles publiés consultés. Au Sprint 1, il n'intervient pas dans la consultation publique (lecture seule). |
+## Acteurs externes
+
+| Acteur | Persona | Échange avec le système |
+| --- | --- | --- |
+| Visiteur / Apprenant | Youssef, 21 ans, apprenant en Développement Web | Consulte les articles |
+| Lauréat Auteur | Sara, 24 ans, lauréate en poste | Rédige et suit ses articles |
+| Modérateur / Admin | Karim, 39 ans, formateur et modérateur | Modère les articles et catégories |
 
 ## Diagramme de contexte
 
 ```mermaid
-flowchart LR
-    Visiteur([Visiteur / Lecteur]) -->|consulte les articles publiés| Blog[Blog des Lauréats]
-    Blog -->|affiche liste et article complet| Visiteur
-    Auteur([Auteur / Lauréat]) -.->|a rédigé les articles publiés| Blog
-    Blog --> BDD[(Base de données MySQL)]
+usecase-beta
+  actor Visiteur("Visiteur / Apprenant (Youssef)")
+  actor Auteur("Lauréat Auteur (Sara)")
+  actor Moderateur("Modérateur / Admin (Karim)")
+  Blog[Blog des Lauréats]
+  Visiteur -- Consulte les articles -- Blog
+  Auteur -- Rédige et suit ses articles -- Blog
+  Moderateur -- Modère les articles et catégories -- Blog
 ```
 
-## Périmètre de l'Itération 1
+## Règle d'itération
 
-- Lecture publique uniquement : aucun acteur, champ ou cas d'usage non confirmé n'est ajouté.
-- Les acteurs et fonctions des sprints suivants (authentification, rédaction, modération) seront ajoutés dans l'itération correspondant à leur sprint, si le diagramme change.
+- Créé au Sprint 1, ce diagramme porte le numéro **Itération 1**.
+- S'il ne change pas au Sprint 2, aucune Itération 2 ne sera créée.
+- Si un nouvel acteur externe arrive dans un sprint ultérieur, on créera directement l'itération de ce sprint en conservant celle-ci.
+- Au Sprint 1 (US-01), seul l'échange du Visiteur est réalisé : lecture publique des articles publiés. Les échanges de l'Auteur et du Modérateur délimitent le système complet et seront réalisés dans les sprints suivants.
